@@ -51,8 +51,8 @@
 
 | Technology | Status |
 |---|---|
-| C | ✅ Learned |
-| C++ | ✅ Learned |
+| C | 
+| C++ |  
 | Python | 📚 Currently Learning |
 | Data Structures | 📚 Learning |
 | Git & GitHub | 🌱 Exploring |
