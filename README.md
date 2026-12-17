@@ -7,9 +7,7 @@
 <h3 align="center">
   💻 CSE Student | Aspiring Software Developer 🚀
 </h3>
-<p align="center">
-  <img src=https://chatgpt.com/s/m_6b2387197d6881918e2874009b652d05"./github-banner.png" width="100%" />
-</p>
+<img src="https://chatgpt.com/s/m_6b2387197d6881918e2874009b652d05">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A5CF6&center=true&vCenter=true&width=550&lines=Hello%2C+Welcome+to+my+GitHub!;C+%7C+C%2B%2B+Programmer;Currently+Learning+Python;Building+My+Future+with+Code" />
