@@ -8,7 +8,7 @@
   💻 CSE Student | Aspiring Software Developer 🚀
 </h3>
 <p align="center">
-  <img src="./github-banner.png" width="100%" />
+  <img src=https://chatgpt.com/s/m_6b2387197d6881918e2874009b652d05"./github-banner.png" width="100%" />
 </p>
 
 <p align="center">
